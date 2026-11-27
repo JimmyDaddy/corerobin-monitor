@@ -1,15 +1,15 @@
 {
   "schemaVersion": 2,
-  "tagName": "v0.1.37",
-  "name": "CoreRobin v0.1.37",
-  "publishedAt": "2026-10-28T15:07:41Z",
-  "releaseUrl": "https://github.com/JimmyDaddy/corerobin-monitor/releases/tag/v0.1.37",
+  "tagName": "v0.1.38",
+  "name": "CoreRobin v0.1.38",
+  "publishedAt": "2026-11-27T14:03:26Z",
+  "releaseUrl": "https://github.com/JimmyDaddy/corerobin-monitor/releases/tag/v0.1.38",
   "installers": [
     {
-      "name": "CoreRobin_0.1.37_aarch64.dmg",
-      "size": 13317369,
-      "sha256": "cf6467d8526eed80584961ed701dfae6ded96c809be6eddb05eda1f9e55bfca9",
-      "url": "https://github.com/JimmyDaddy/corerobin-monitor/releases/download/v0.1.37/CoreRobin_0.1.37_aarch64.dmg",
+      "name": "CoreRobin_0.1.38_aarch64.dmg",
+      "size": 13361295,
+      "sha256": "a1e56db55f4efbdfb592f08c62e83e8221a60cbe5745a5417a6b7f18c5ff3a3d",
+      "url": "https://github.com/JimmyDaddy/corerobin-monitor/releases/download/v0.1.38/CoreRobin_0.1.38_aarch64.dmg",
       "id": "macos-arm64-dmg",
       "platform": "macos",
       "architecture": "Apple Silicon",
@@ -17,10 +17,10 @@
       "status": "tested"
     },
     {
-      "name": "CoreRobin_0.1.37_x64.dmg",
-      "size": 14139899,
-      "sha256": "4973617365c61d64bbed5a4591aa05557474e871f56d667ff288dfc2ad8615d7",
-      "url": "https://github.com/JimmyDaddy/corerobin-monitor/releases/download/v0.1.37/CoreRobin_0.1.37_x64.dmg",
+      "name": "CoreRobin_0.1.38_x64.dmg",
+      "size": 14191135,
+      "sha256": "1a19d2805ed62da6c2ceab6da682f3d5cef26bcdc260ab9301fbb9f5d6c57002",
+      "url": "https://github.com/JimmyDaddy/corerobin-monitor/releases/download/v0.1.38/CoreRobin_0.1.38_x64.dmg",
       "id": "macos-x64-dmg",
       "platform": "macos",
       "architecture": "Intel",
@@ -28,10 +28,10 @@
       "status": "limited"
     },
     {
-      "name": "CoreRobin_0.1.37_x64-setup.exe",
-      "size": 10352682,
-      "sha256": "f84da7754909f9e18f3db433a7c3cfbf32c8d60104abb307a09b3869606758e2",
-      "url": "https://github.com/JimmyDaddy/corerobin-monitor/releases/download/v0.1.37/CoreRobin_0.1.37_x64-setup.exe",
+      "name": "CoreRobin_0.1.38_x64-setup.exe",
+      "size": 10348471,
+      "sha256": "375e8bf1e5b522377fac9953b608eb31195849bcf36cd6e845ac0527a5519aa8",
+      "url": "https://github.com/JimmyDaddy/corerobin-monitor/releases/download/v0.1.38/CoreRobin_0.1.38_x64-setup.exe",
       "id": "windows-x64-exe",
       "platform": "windows",
       "architecture": "x64",
@@ -39,10 +39,10 @@
       "status": "preview"
     },
     {
-      "name": "CoreRobin_0.1.37_x64_en-US.msi",
-      "size": 13225984,
-      "sha256": "2f3e8c3c968ee5ab23f3e20bbf75e6477847c8dcac173d32bc1f1076e1e7a28b",
-      "url": "https://github.com/JimmyDaddy/corerobin-monitor/releases/download/v0.1.37/CoreRobin_0.1.37_x64_en-US.msi",
+      "name": "CoreRobin_0.1.38_x64_en-US.msi",
+      "size": 13221888,
+      "sha256": "e96fde93b38942090543616cd07468639a4f20a7617d7e262e0cac722e879e2c",
+      "url": "https://github.com/JimmyDaddy/corerobin-monitor/releases/download/v0.1.38/CoreRobin_0.1.38_x64_en-US.msi",
       "id": "windows-x64-msi",
       "platform": "windows",
       "architecture": "x64",
@@ -50,10 +50,10 @@
       "status": "preview"
     },
     {
-      "name": "CoreRobin_0.1.37_amd64.AppImage",
-      "size": 94927352,
-      "sha256": "cc58b9f6bcf725bf06e1e6430504832c106e905a32921166a9b0ec9587c61bc1",
-      "url": "https://github.com/JimmyDaddy/corerobin-monitor/releases/download/v0.1.37/CoreRobin_0.1.37_amd64.AppImage",
+      "name": "CoreRobin_0.1.38_amd64.AppImage",
+      "size": 94988792,
+      "sha256": "36c932070bd0a5f3894a0ff3d401e7bb31629ea09e7bd311c750ae8a090880c6",
+      "url": "https://github.com/JimmyDaddy/corerobin-monitor/releases/download/v0.1.38/CoreRobin_0.1.38_amd64.AppImage",
       "id": "linux-x64-appimage",
       "platform": "linux",
       "architecture": "x64",
@@ -61,10 +61,10 @@
       "status": "preview"
     },
     {
-      "name": "CoreRobin_0.1.37_amd64.deb",
-      "size": 15758636,
-      "sha256": "969a3739e5e87417495afcf696e9edaf55269f1787bdd543af3ea6c80ffad13f",
-      "url": "https://github.com/JimmyDaddy/corerobin-monitor/releases/download/v0.1.37/CoreRobin_0.1.37_amd64.deb",
+      "name": "CoreRobin_0.1.38_amd64.deb",
+      "size": 15829800,
+      "sha256": "53b5b6ae969eb8318e02ad6857ad21e472d879c8a7606d89b6f68da0943980bc",
+      "url": "https://github.com/JimmyDaddy/corerobin-monitor/releases/download/v0.1.38/CoreRobin_0.1.38_amd64.deb",
       "id": "linux-x64-deb",
       "platform": "linux",
       "architecture": "x64",
@@ -76,20 +76,42 @@
     {
       "name": "corerobin.spdx.json",
       "size": 4791,
-      "url": "https://github.com/JimmyDaddy/corerobin-monitor/releases/download/v0.1.37/corerobin.spdx.json"
+      "url": "https://github.com/JimmyDaddy/corerobin-monitor/releases/download/v0.1.38/corerobin.spdx.json"
     },
     {
       "name": "SHA256SUMS",
       "size": 1346,
-      "url": "https://github.com/JimmyDaddy/corerobin-monitor/releases/download/v0.1.37/SHA256SUMS"
+      "url": "https://github.com/JimmyDaddy/corerobin-monitor/releases/download/v0.1.38/SHA256SUMS"
     },
     {
       "name": "SHA256SUMS.sigstore.json",
-      "size": 10767,
-      "url": "https://github.com/JimmyDaddy/corerobin-monitor/releases/download/v0.1.37/SHA256SUMS.sigstore.json"
+      "size": 10715,
+      "url": "https://github.com/JimmyDaddy/corerobin-monitor/releases/download/v0.1.38/SHA256SUMS.sigstore.json"
     }
   ],
   "releaseHistory": [
+    {
+      "tagName": "v0.1.38",
+      "publishedAt": "2026-11-27T14:03:26Z",
+      "title": {
+        "zh-CN": "磁盘扫描大幅提速，应用加载与清理体验更轻快",
+        "en": "Much faster disk scans and snappier cleanup"
+      },
+      "items": [
+        {
+          "zh-CN": "大幅提升全盘与文件夹空间扫描速度，再次扫描时会自动复用未变化的系统目录与应用程序包，同时显著减少本机扫描索引的磁盘占用。",
+          "en": "Greatly sped up full-disk and folder space scans, reusing unchanged system directories and app bundles on repeat scans while significantly reducing local index storage usage."
+        },
+        {
+          "zh-CN": "修复部分完整扫描后大文件列表为空的问题，并加快重复文件排查、大文件洞察与快速清理的分析速度。",
+          "en": "Fixed an issue where the largest files list could appear empty after a full scan, and sped up duplicate file checks, file insights, and quick cleanup analysis."
+        },
+        {
+          "zh-CN": "优化应用列表大小统计、应用图标显示与大型应用卸载前的确认速度，同时降低 macOS 上电池与电源状态采集的系统开销，让界面打开和切换更流畅。",
+          "en": "Sped up app size calculation, app icon loading, and pre-uninstall verification for large apps, while lowering the overhead of reading battery and power status on macOS for a more responsive interface."
+        }
+      ]
+    },
     {
       "tagName": "v0.1.37",
       "publishedAt": "2026-10-28T15:07:41Z",
